@@ -13,3 +13,8 @@ https://onboarding.unionbankofindia.bank.in/page/648423ce0f6ea300189f1da7
 
 
 
+https://pnbvkyc.pnb.bank.in/page/675bc7659e9b5ab300eb2895
+
+
+
+
